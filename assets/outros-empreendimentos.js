@@ -44,6 +44,16 @@
       specs: 'Ágio · Aparecida de Goiânia',
       selo: 'De R$ 1.268.000 por R$ 1.245.000',
       tint: '28,30,32'
+    },
+    {
+      slug: 'lodge-vaca-brava',
+      nome: 'Lodge Vaca Brava',
+      img: '/lodge-vaca-brava/img/hero.jpg',
+      logo: '/lodge-vaca-brava/img/logo-lodge.png',
+      texto: 'Apartamentos com piscina privativa a 300 m do Parque Vaca Brava.',
+      specs: '3 ou 4 suítes · 212 a 446 m²',
+      selo: 'Pronto para morar',
+      tint: '28,30,32'
     }
   ];
 

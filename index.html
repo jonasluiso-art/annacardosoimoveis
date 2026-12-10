@@ -72,6 +72,9 @@ h1{font-family:var(--serif);font-weight:300;font-size:clamp(54px,7vw,92px);line-
 .cards .card-oasis::after{background:linear-gradient(90deg,rgba(15,47,41,.75) 0%,rgba(15,47,41,.3) 55%,rgba(15,47,41,0) 85%),linear-gradient(180deg,rgba(15,47,41,.1) 0%,rgba(15,47,41,.45) 40%,rgba(15,47,41,.94) 100%)}
 .card-oasis .card-body img.logo{height:118px}
 .card-oasis .more{border-color:#F0B79C}
+.card-wide{grid-column:1/-1}
+.cards .card-wide::after{background:linear-gradient(90deg,rgba(24,26,28,.88) 0%,rgba(24,26,28,.45) 45%,rgba(24,26,28,0) 75%),linear-gradient(180deg,rgba(24,26,28,0) 50%,rgba(24,26,28,.6) 100%)}
+.card-wide img{object-position:center 55%}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .card:hover img{transform:scale(1.04)}
 .card::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,26,28,.85) 0%,rgba(24,26,28,.45) 55%,rgba(24,26,28,.1) 100%)}
@@ -257,6 +260,16 @@ footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:
           <div class="specs">Ágio · Aparecida de Goiânia</div>
           <div class="badge badge-gold">De R$ 1.268.000 por R$ 1.245.000</div>
           <span class="more">Conhecer o imóvel <span>→</span></span>
+        </div>
+      </a>
+      <a class="card card-wide fade d3" href="/lodge-vaca-brava/">
+        <img src="/lodge-vaca-brava/img/hero.jpg" alt="Varanda da piscina do Lodge Vaca Brava" loading="lazy">
+        <div class="card-body">
+          <img class="logo" src="/lodge-vaca-brava/img/logo-lodge.png" alt="Lodge Parque Vaca Brava">
+          <p>Apartamentos com piscina privativa a 300 m do Parque Vaca Brava.</p>
+          <div class="specs">3 ou 4 suítes · 212 a 446 m² · Goiânia</div>
+          <div class="badge badge-gold">Pronto para morar</div>
+          <span class="more">Conhecer o empreendimento <span>→</span></span>
         </div>
       </a>
     </div>
